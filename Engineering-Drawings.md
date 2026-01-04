@@ -1,6 +1,6 @@
 ## Devil Slide – Engineering Drawing
 
-- **File**: [Devil Slide – Exploded View Diagram (PDF)](https://github.com/toymakerinchina-netizen/dream-garden-indoor-playground/blob/main/Devil-Slide_Engineering_Exploded-View.pdf)
+- **File**: [Devil Slide – Exploded View Diagram (PDF)](https://github.com/toymakerinchina-netizen/dream-garden-indoor-playground/blob/9ba18dc8dac5def554f435978a165df99cf0bb75/Devil's%20Slide%20(amusement%20ride)%20exploded%20view%20diagram.pdf
 - **Content**: Structural breakdown and assembly reference
 - **Application**: Indoor playground slide systems
 - **Status**: Official engineering documentation
