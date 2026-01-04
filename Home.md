@@ -1,4 +1,3 @@
-Welcome to the dream-garden-indoor-playground wiki!
 # Dream Garden Engineering & Safety Standards
 
 This wiki serves as the official technical reference for Dream Garden indoor playground equipment, focusing on engineering logic, safety principles, material standards, and project implementation practices.
@@ -64,4 +63,16 @@ This wiki will progressively document:
 
 - Engineering concepts and structural logic  
 - Safety design principles and material standards  
-- In
+- Installation considerations and system configuration  
+- Representative project methodologies  
+
+It serves as a long-term technical reference rather than a marketing showcase.
+
+---
+
+## Official References
+
+- Dream Garden Official Website: https://www.toymakerinchina.com  
+- Playground Solutions Portal: https://www.playgroundinchina.com  
+
+For commercial inquiries or customized solutions, please contact Dream Garden through official channels.
